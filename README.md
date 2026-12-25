@@ -1,6 +1,6 @@
 # Oguz Enver Uzan, portfolio
 
-Personal site showing my Kaggle notebooks.
+Personal site showing my Kaggle notebooks: https://oguzuzan.github.io/
 
 A GitHub Action runs every day: it reads the public Kaggle profile, adds new notebooks, updates the notebook rank and publishes the site.
 
