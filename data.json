@@ -603,12 +603,12 @@
    "source": "",
    "score": null,
    "cover": "brain-hemorrhage-detection-seg-u-net.webp",
-   "about": "⚠️ Note: This work is entirely for educational and research purposes . The developed models are not clinical diagnostic tools.",
    "more": [
     "brain-hemorrhage-detection-seg-u-net-1.webp",
     "brain-hemorrhage-detection-seg-u-net-2.webp",
     "brain-hemorrhage-detection-seg-u-net-3.webp"
-   ]
+   ],
+   "about": "⚠️ Note: This work is entirely for educational and research purposes . The developed models are not clinical diagnostic tools."
   },
   {
    "slug": "nasa-jet-engine-c-mapss-remaining-useful-life-rul",
