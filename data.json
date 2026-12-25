@@ -1,0 +1,861 @@
+{
+ "updated": "2026-12-25",
+ "rank": 706,
+ "history": [
+  [
+   "2025-01-03",
+   1236
+  ],
+  [
+   "2025-01-10",
+   1101
+  ],
+  [
+   "2025-01-17",
+   1109
+  ],
+  [
+   "2025-01-24",
+   1119
+  ],
+  [
+   "2025-01-31",
+   1140
+  ],
+  [
+   "2025-02-07",
+   1180
+  ],
+  [
+   "2025-02-14",
+   1234
+  ],
+  [
+   "2025-02-21",
+   1175
+  ],
+  [
+   "2025-02-28",
+   1178
+  ],
+  [
+   "2025-03-07",
+   1189
+  ],
+  [
+   "2025-03-14",
+   1198
+  ],
+  [
+   "2025-03-21",
+   1208
+  ],
+  [
+   "2025-03-28",
+   1222
+  ],
+  [
+   "2025-04-04",
+   1201
+  ],
+  [
+   "2025-04-11",
+   1223
+  ],
+  [
+   "2025-04-18",
+   1204
+  ],
+  [
+   "2025-04-25",
+   1218
+  ],
+  [
+   "2025-05-02",
+   1215
+  ],
+  [
+   "2025-05-09",
+   1228
+  ],
+  [
+   "2025-05-16",
+   1241
+  ],
+  [
+   "2025-05-23",
+   1252
+  ],
+  [
+   "2025-05-30",
+   1254
+  ],
+  [
+   "2025-06-06",
+   1270
+  ],
+  [
+   "2025-06-13",
+   1297
+  ],
+  [
+   "2025-06-20",
+   1304
+  ],
+  [
+   "2025-06-27",
+   1325
+  ],
+  [
+   "2025-07-04",
+   1348
+  ],
+  [
+   "2025-07-11",
+   2029
+  ],
+  [
+   "2025-07-18",
+   2041
+  ],
+  [
+   "2025-07-25",
+   2058
+  ],
+  [
+   "2025-08-01",
+   2082
+  ],
+  [
+   "2025-08-08",
+   2095
+  ],
+  [
+   "2025-08-15",
+   2126
+  ],
+  [
+   "2025-08-22",
+   2106
+  ],
+  [
+   "2025-08-29",
+   2135
+  ],
+  [
+   "2025-09-05",
+   2133
+  ],
+  [
+   "2025-09-12",
+   2169
+  ],
+  [
+   "2025-09-19",
+   2161
+  ],
+  [
+   "2025-09-26",
+   2187
+  ],
+  [
+   "2025-10-03",
+   2176
+  ],
+  [
+   "2025-10-10",
+   2213
+  ],
+  [
+   "2025-10-17",
+   2224
+  ],
+  [
+   "2025-10-24",
+   2251
+  ],
+  [
+   "2025-10-31",
+   2256
+  ],
+  [
+   "2025-11-07",
+   2244
+  ],
+  [
+   "2025-11-14",
+   2298
+  ],
+  [
+   "2025-11-21",
+   2288
+  ],
+  [
+   "2025-11-28",
+   2337
+  ],
+  [
+   "2025-12-05",
+   2345
+  ],
+  [
+   "2025-12-12",
+   2357
+  ],
+  [
+   "2025-12-19",
+   2420
+  ],
+  [
+   "2025-12-26",
+   2414
+  ],
+  [
+   "2026-01-02",
+   2481
+  ],
+  [
+   "2026-01-09",
+   2509
+  ],
+  [
+   "2026-01-16",
+   2515
+  ],
+  [
+   "2026-01-23",
+   2594
+  ],
+  [
+   "2026-01-30",
+   2602
+  ],
+  [
+   "2026-02-06",
+   2662
+  ],
+  [
+   "2026-02-13",
+   2708
+  ],
+  [
+   "2026-02-20",
+   2722
+  ],
+  [
+   "2026-02-27",
+   2779
+  ],
+  [
+   "2026-03-06",
+   2819
+  ],
+  [
+   "2026-03-13",
+   2829
+  ],
+  [
+   "2026-03-20",
+   2882
+  ],
+  [
+   "2026-03-27",
+   2906
+  ],
+  [
+   "2026-04-03",
+   2894
+  ],
+  [
+   "2026-04-10",
+   2944
+  ],
+  [
+   "2026-04-17",
+   2958
+  ],
+  [
+   "2026-04-24",
+   2941
+  ],
+  [
+   "2026-05-01",
+   2995
+  ],
+  [
+   "2026-05-08",
+   3032
+  ],
+  [
+   "2026-05-15",
+   3031
+  ],
+  [
+   "2026-05-22",
+   3080
+  ],
+  [
+   "2026-05-29",
+   3094
+  ],
+  [
+   "2026-06-05",
+   3102
+  ],
+  [
+   "2026-06-12",
+   3079
+  ],
+  [
+   "2026-06-19",
+   3147
+  ],
+  [
+   "2026-06-26",
+   3159
+  ],
+  [
+   "2026-07-03",
+   3135
+  ],
+  [
+   "2026-07-10",
+   3117
+  ],
+  [
+   "2026-07-17",
+   3172
+  ],
+  [
+   "2026-07-24",
+   3164
+  ],
+  [
+   "2026-07-31",
+   3109
+  ],
+  [
+   "2026-08-07",
+   3138
+  ],
+  [
+   "2026-08-14",
+   3155
+  ],
+  [
+   "2026-08-21",
+   3155
+  ],
+  [
+   "2026-08-28",
+   3118
+  ],
+  [
+   "2026-09-04",
+   3102
+  ],
+  [
+   "2026-09-11",
+   3186
+  ],
+  [
+   "2026-09-18",
+   3192
+  ],
+  [
+   "2026-09-25",
+   3169
+  ],
+  [
+   "2026-10-02",
+   3153
+  ],
+  [
+   "2026-10-09",
+   3022
+  ],
+  [
+   "2026-10-16",
+   2329
+  ],
+  [
+   "2026-10-23",
+   1493
+  ],
+  [
+   "2026-10-30",
+   1322
+  ],
+  [
+   "2026-11-06",
+   1215
+  ],
+  [
+   "2026-11-13",
+   1074
+  ],
+  [
+   "2026-11-20",
+   1043
+  ],
+  [
+   "2026-11-27",
+   1041
+  ],
+  [
+   "2026-12-04",
+   854
+  ],
+  [
+   "2026-12-11",
+   801
+  ],
+  [
+   "2026-12-18",
+   724
+  ],
+  [
+   "2026-12-25",
+   706
+  ]
+ ],
+ "notebooks": [
+  {
+   "slug": "ted-talks-why-do-some-go-viral",
+   "title": "TED Talks: Why Do Some Go Viral?",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "votes": 9,
+   "tags": [],
+   "source": "",
+   "score": null,
+   "cover": "ted-talks-why-do-some-go-viral.webp",
+   "more": [
+    "ted-talks-why-do-some-go-viral-1.webp",
+    "ted-talks-why-do-some-go-viral-2.webp"
+   ],
+   "about": "Question: Among thousands of people speaking on the same stage in the same format, some talks reach 50+ million views while most stay below 1 million. How much of this difference do the title, speaker, and timing explain?"
+  },
+  {
+   "slug": "why-do-employees-leave-eda-lightgbm-s6e12",
+   "title": "Why Do Employees Leave? EDA + LightGBM [S6E12]",
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "votes": 22,
+   "tags": [],
+   "source": "Predicting Employee Attrition",
+   "score": 0.83686,
+   "cover": "why-do-employees-leave-eda-lightgbm-s6e12.webp",
+   "more": [
+    "why-do-employees-leave-eda-lightgbm-s6e12-1.webp",
+    "why-do-employees-leave-eda-lightgbm-s6e12-2.webp"
+   ],
+   "about": "Goal: predict the probability that an employee leaves the company ( attrition )."
+  },
+  {
+   "slug": "gta-vi-hype-vs-stock-causal-inference",
+   "title": "GTA VI: Hype vs Stock (Causal Inference)",
+   "created": "2026-11-12",
+   "updated": "2026-11-12",
+   "votes": 11,
+   "tags": [],
+   "source": "",
+   "score": null,
+   "cover": "gta-vi-hype-vs-stock-causal-inference.webp",
+   "more": [
+    "gta-vi-hype-vs-stock-causal-inference-1.webp",
+    "gta-vi-hype-vs-stock-causal-inference-2.webp"
+   ],
+   "about": "GTA VI is one of the most anticipated games in the world. Rockstar (the studio behind the game) released two trailers and delayed the release date twice . Rockstar is owned by a company called Take-Two , and its stock is traded on the stock exchange (ticker: TTWO )."
+  },
+  {
+   "slug": "satellite-ship-detection",
+   "title": "Satellite Ship Detection",
+   "created": "2026-11-05",
+   "updated": "2026-11-08",
+   "votes": 10,
+   "tags": [
+    "gpu"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "satellite-ship-detection.webp",
+   "more": [],
+   "about": ""
+  },
+  {
+   "slug": "predicting-credit-card-fraud-ps-s6e11",
+   "title": "Predicting Credit Card Fraud (PS-S6E11)",
+   "created": "2026-11-01",
+   "updated": "2026-11-01",
+   "votes": 15,
+   "tags": [],
+   "source": "Predicting Credit Card Fraud",
+   "score": 0.94787,
+   "cover": "predicting-credit-card-fraud-ps-s6e11.webp",
+   "more": [
+    "predicting-credit-card-fraud-ps-s6e11-1.webp",
+    "predicting-credit-card-fraud-ps-s6e11-2.webp"
+   ],
+   "about": "Key Finding: The data appears to be largely generated from an additive (logistic-like) process; hence, shallow trees and spline-based logistic regression achieve equal or superior performance compared to deep trees."
+  },
+  {
+   "slug": "teaching-a-robot-to-run-then-injuring-it",
+   "title": "Teaching a Robot to Run, Then Injuring It",
+   "created": "2026-10-23",
+   "updated": "2026-10-26",
+   "votes": 8,
+   "tags": [],
+   "source": "",
+   "score": null,
+   "cover": "teaching-a-robot-to-run-then-injuring-it.webp",
+   "more": [
+    "teaching-a-robot-to-run-then-injuring-it-1.webp",
+    "teaching-a-robot-to-run-then-injuring-it-2.webp"
+   ],
+   "about": "MuJoCo Ant-v5 · Stable-Baselines3 · 3 algorithms × 3 seeds · relearning of an injured robot"
+  },
+  {
+   "slug": "growing-neural-cellular-automata-self-healing",
+   "title": "🦎 Growing Neural Cellular Automata: Self Healing",
+   "created": "2026-10-20",
+   "updated": "2026-10-22",
+   "votes": 7,
+   "tags": [
+    "gpu"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "growing-neural-cellular-automata-self-healing.webp",
+   "still": "growing-neural-cellular-automata-self-healing-still.webp",
+   "more": [
+    "growing-neural-cellular-automata-self-healing-1.webp",
+    "growing-neural-cellular-automata-self-healing-2.webp",
+    "growing-neural-cellular-automata-self-healing-3.webp"
+   ],
+   "about": "Abstract. In this notebook, we train a system where each cell looks only at its 3×3 neighborhood and shares the exact same small neural network across all cells . The system starts from a single \"alive\" pixel to generate a target image (emoji), and repairs itself when the image is corrupted. The…"
+  },
+  {
+   "slug": "bitcoin-anti-money-laundering-eda-graph-drift",
+   "title": "Bitcoin Anti Money Laundering: EDA, Graph & Drift",
+   "created": "2026-10-18",
+   "updated": "2026-10-19",
+   "votes": 13,
+   "tags": [],
+   "source": "",
+   "score": null,
+   "cover": "bitcoin-anti-money-laundering-eda-graph-drift.webp",
+   "more": [
+    "bitcoin-anti-money-laundering-eda-graph-drift-1.webp",
+    "bitcoin-anti-money-laundering-eda-graph-drift-2.webp"
+   ],
+   "about": "Objective of this notebook: In the context of anti-money laundering (AML), classify each transaction in the Bitcoin transaction graph as illicit or licit . In doing so, our goal is not merely to achieve a \"high score,\" but to demonstrate the rationale behind every step ."
+  },
+  {
+   "slug": "deepfake-voice-detection-leakage-aware",
+   "title": "Deepfake Voice Detection: Leakage Aware",
+   "created": "2026-10-14",
+   "updated": "2026-10-17",
+   "votes": 9,
+   "tags": [],
+   "source": "",
+   "score": null,
+   "cover": "deepfake-voice-detection-leakage-aware.webp",
+   "more": [
+    "deepfake-voice-detection-leakage-aware-1.webp",
+    "deepfake-voice-detection-leakage-aware-2.webp",
+    "deepfake-voice-detection-leakage-aware-3.webp"
+   ],
+   "about": "File names are in the Source-to-Target format. Source speaker = the original owner of the speech; the content of the fake file (spoken words) comes from the source speaker, while only the voice timbre is converted to the target."
+  },
+  {
+   "slug": "sn9-optical-sar-registration-eda-baselines",
+   "title": "SN9 Optical-SAR Registration: EDA & Baselines",
+   "created": "2026-10-12",
+   "updated": "2026-10-14",
+   "votes": 7,
+   "tags": [
+    "gpu"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "sn9-optical-sar-registration-eda-baselines.webp",
+   "more": [
+    "sn9-optical-sar-registration-eda-baselines-1.webp",
+    "sn9-optical-sar-registration-eda-baselines-2.webp",
+    "sn9-optical-sar-registration-eda-baselines-3.webp"
+   ],
+   "about": "Swift and effective disaster response often relies on the integration and analysis of diverse remote sensing data sources such as electro-optical (EO) and Synthetic Aperture Radar (SAR) . However, co-registering optical and SAR imagery remains a major challenge due to the inherent differences in…"
+  },
+  {
+   "slug": "brain-hemorrhage-detection-seg-u-net",
+   "title": "🧠 Brain Hemorrhage Detection & Seg (U-Net)",
+   "created": "2026-10-10",
+   "updated": "2026-10-11",
+   "votes": 8,
+   "tags": [
+    "healthcare",
+    "image classification",
+    "image segmentation",
+    "computer vision",
+    "deep learning"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "brain-hemorrhage-detection-seg-u-net.webp",
+   "about": "⚠️ Note: This work is entirely for educational and research purposes . The developed models are not clinical diagnostic tools.",
+   "more": [
+    "brain-hemorrhage-detection-seg-u-net-1.webp",
+    "brain-hemorrhage-detection-seg-u-net-2.webp",
+    "brain-hemorrhage-detection-seg-u-net-3.webp"
+   ]
+  },
+  {
+   "slug": "nasa-jet-engine-c-mapss-remaining-useful-life-rul",
+   "title": "NASA Jet Engine C-MAPSS|Remaining Useful Life(RUL)",
+   "created": "2026-10-08",
+   "updated": "2026-10-08",
+   "votes": 7,
+   "tags": [
+    "gpu"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "nasa-jet-engine-c-mapss-remaining-useful-life-rul.webp",
+   "more": [
+    "nasa-jet-engine-c-mapss-remaining-useful-life-rul-1.webp",
+    "nasa-jet-engine-c-mapss-remaining-useful-life-rul-2.webp"
+   ],
+   "about": "In this study, we predict the Remaining Useful Life (RUL) of an aircraft engine fleet using the NASA C-MAPSS dataset. The objective is to build Prognostics & Health Management (PHM) models that enable predictive maintenance planning before failures occur."
+  },
+  {
+   "slug": "sms-spam-detection-end-to-end-ml-pipeline",
+   "title": "SMS Spam Detection 📱| End to End ML Pipeline",
+   "created": "2026-10-07",
+   "updated": "2026-10-07",
+   "votes": 9,
+   "tags": [
+    "nlp",
+    "text mining",
+    "text classification",
+    "data visualization",
+    "exploratory data analysis"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "sms-spam-detection-end-to-end-ml-pipeline.webp",
+   "more": [
+    "sms-spam-detection-end-to-end-ml-pipeline-1.webp",
+    "sms-spam-detection-end-to-end-ml-pipeline-2.webp"
+   ],
+   "about": "Goal: To develop a high-accuracy model that classifies SMS messages as spam or ham (legitimate)."
+  },
+  {
+   "slug": "rag-based-q-a-for-apple-devices",
+   "title": "RAG Based Q&A for Apple Devices",
+   "created": "2024-12-30",
+   "updated": "2025-01-02",
+   "votes": 35,
+   "tags": [
+    "science and technology",
+    "question answering",
+    "text generation"
+   ],
+   "source": "",
+   "score": null,
+   "more": [],
+   "about": "To make text understandable for machines, it needs to be converted into numerical vectors, often referred to as embeddings. These embeddings represent the text in a way that models can process and analyze. In this project, we use a custom class called GeminiEmbeddingFunction to generate these…"
+  },
+  {
+   "slug": "image-generation-with-keras-stable-diffusion",
+   "title": "Image Generation with Keras & Stable Diffusion",
+   "created": "2024-11-19",
+   "updated": "2024-11-23",
+   "votes": 29,
+   "tags": [
+    "keras",
+    "image generator",
+    "deep learning"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "image-generation-with-keras-stable-diffusion.webp",
+   "more": [],
+   "about": ""
+  },
+  {
+   "slug": "multioutput-prediction-for-powerlifting-lifts",
+   "title": "Multioutput Prediction for Powerlifting Lifts 🏋🏻",
+   "created": "2024-10-23",
+   "updated": "2024-12-28",
+   "votes": 32,
+   "tags": [
+    "data cleaning",
+    "health and fitness",
+    "regression",
+    "data analytics",
+    "exploratory data analysis"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "multioutput-prediction-for-powerlifting-lifts.webp",
+   "more": [
+    "multioutput-prediction-for-powerlifting-lifts-1.webp",
+    "multioutput-prediction-for-powerlifting-lifts-2.webp"
+   ],
+   "about": "By analyzing the heatmap of missing values, we examine which columns in the dataset have the most missing data and explore potential relationships between them."
+  },
+  {
+   "slug": "s4e10-loan-approval-prediction-lightautoml",
+   "title": "S4E10|Loan Approval Prediction 📑✅| LightAutoML",
+   "created": "2024-10-10",
+   "updated": "2024-10-20",
+   "votes": 26,
+   "tags": [],
+   "source": "Loan Approval Prediction",
+   "score": 0.96811,
+   "cover": "s4e10-loan-approval-prediction-lightautoml.webp",
+   "more": [
+    "s4e10-loan-approval-prediction-lightautoml-1.webp"
+   ],
+   "about": ""
+  },
+  {
+   "slug": "ad-click-prediction",
+   "title": "Ad Click Prediction 👆🎯🌟",
+   "created": "2024-09-18",
+   "updated": "2024-10-08",
+   "votes": 36,
+   "tags": [
+    "internet",
+    "classification",
+    "data analytics",
+    "data visualization",
+    "exploratory data analysis"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "ad-click-prediction.webp",
+   "more": [
+    "ad-click-prediction-1.webp",
+    "ad-click-prediction-2.webp"
+   ],
+   "about": "I plan to apply the KNN imputation method to fill in the missing values ​​in the Age column. First, I will analyze the rows with missing values ​​to determine the appropriate neighbors."
+  },
+  {
+   "slug": "home-equity-loan-prediction",
+   "title": "Home Equity Loan Prediction 🏠🤝💸",
+   "created": "2024-05-02",
+   "updated": "2024-05-04",
+   "votes": 37,
+   "tags": [
+    "finance",
+    "banking",
+    "classification",
+    "data analytics",
+    "data visualization"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "home-equity-loan-prediction.webp",
+   "more": [
+    "home-equity-loan-prediction-1.webp",
+    "home-equity-loan-prediction-2.webp"
+   ],
+   "about": "DEBTINC: Debt-to-income ratio (all your monthly debt payments divided by your gross monthly income. This number is one way lenders measure your ability to manage the monthly payments to repay the money you plan to borrow."
+  },
+  {
+   "slug": "house-price-prediction",
+   "title": "House Price Prediction 🏠💰",
+   "created": "2024-04-20",
+   "updated": "2024-04-20",
+   "votes": 40,
+   "tags": [],
+   "source": "House Prices - Advanced Regression Techniques",
+   "score": 0.129,
+   "cover": "house-price-prediction.webp",
+   "more": [
+    "house-price-prediction-1.webp",
+    "house-price-prediction-2.webp"
+   ],
+   "about": "Each category is unique enough to make the assumption that we can assign LotFrontage by Neighborhood categories."
+  },
+  {
+   "slug": "titanic-survival-prediction",
+   "title": "Titanic Survival Prediction 🧊🚢🌊💔",
+   "created": "2024-03-26",
+   "updated": "2026-10-06",
+   "votes": 53,
+   "tags": [],
+   "source": "Titanic - Machine Learning from Disaster",
+   "score": 0.78229,
+   "cover": "titanic-survival-prediction.webp",
+   "more": [
+    "titanic-survival-prediction-1.webp",
+    "titanic-survival-prediction-2.webp"
+   ],
+   "about": "In the outlier section, we can investigate outliers for 'Age' and 'Fare'. I anticipate that age is unlikely to exhibit outliers; therefore, I am solely examining the 'Fare' column for any potential outliers."
+  },
+  {
+   "slug": "human-vs-ai-text-classifier-nlp",
+   "title": "Human vs AI Text Classifier (NLP)",
+   "created": "2024-02-28",
+   "updated": "2024-04-11",
+   "votes": 38,
+   "tags": [
+    "nlp",
+    "artificial intelligence",
+    "text classification"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "human-vs-ai-text-classifier-nlp.webp",
+   "more": [],
+   "about": "Due to the very large dataset and the additional data I added myself, processing times became excessively long."
+  },
+  {
+   "slug": "student-performance",
+   "title": "Student Performance ⭐",
+   "created": "2024-01-09",
+   "updated": "2026-10-06",
+   "votes": 44,
+   "tags": [
+    "beginner",
+    "linear regression",
+    "data analytics",
+    "data visualization",
+    "exploratory data analysis"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "student-performance.webp",
+   "more": [
+    "student-performance-1.webp",
+    "student-performance-2.webp"
+   ],
+   "about": "We need to convert the \"Extracurricular Activities\" column to numeric format. Because we are preparing it for machine learning and the machine only understands numeric values."
+  },
+  {
+   "slug": "breast-cancer-diagnosis-pipeline-rbf-svm-xai",
+   "title": "Breast Cancer Diagnosis 🎗️|Pipeline, RBF-SVM&XAI",
+   "created": "2023-12-17",
+   "updated": "2026-10-06",
+   "votes": 11,
+   "tags": [
+    "cancer",
+    "classification",
+    "exploratory data analysis",
+    "pca",
+    "svm"
+   ],
+   "source": "",
+   "score": null,
+   "cover": "breast-cancer-diagnosis-pipeline-rbf-svm-xai.webp",
+   "more": [
+    "breast-cancer-diagnosis-pipeline-rbf-svm-xai-1.webp",
+    "breast-cancer-diagnosis-pipeline-rbf-svm-xai-2.webp"
+   ],
+   "about": "In this study, we predict whether a tumor is benign or malignant using cell nucleus features computed from fine needle aspirate (FNA) images."
+  }
+ ]
+}
