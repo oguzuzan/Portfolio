@@ -9,8 +9,8 @@ text   title, sentence on the card, result, paragraph on the project page
 """
 BIO = "I’m a data scientist based in Warsaw. I build machine learning projects and share them on Kaggle."
 
-# Paste the code from Google Search Console here if you verify with an HTML tag.
-GOOGLE_VERIFICATION = ""
+# Google Search Console ownership code. Keep it here, or the site loses its verified status.
+GOOGLE_VERIFICATION = "7DmFDHlLJ-QXVhw5Hz1QP_FOfVd2adiOCRtC9ad3N_w"
 
 row = lambda f, y0, y1, xs, w: [[f, x, y0, x + w, y1] for x in xs]
 P = {
